@@ -1,3 +1,3 @@
 # Welcome to the avangers wiki!
 
-Ver instalaciones aqui: [aqui](Instalaciones)
+Ver instalaciones [aqui](Instalaciones)
